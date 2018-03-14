@@ -12,7 +12,7 @@
 |4章 P.94 l.25    |`return -np.sum(np.log(y[np.arange(batch_size), t])) / batch_size` |`return -np.sum(np.log(y[np.arange(batch_size), t] + 1e-7)) / batch_size` |
 |4章 P.94 下      |`t`がラベル表現の場合は、`np.log( y[np.arange(batch_size), t] )`として、同じ処理を実現します。 |`t`がラベル表現の場合は、`np.log( y[np.arange(batch_size), t] )`として、同じ処理を実現します（ここでの説明は、見やすさを優先して「微小な値`1e-7`」の記載は省略します）。 |
 |4章 P.110 式4.8  |![image](https://user-images.githubusercontent.com/8306554/34239907-f426cce6-e64d-11e7-809b-8ce7f6b7a11d.png) |![image](https://user-images.githubusercontent.com/8306554/34239944-2f9d9a84-e64e-11e7-8cba-ccd4c5f2870a.png) |
-|4章 P.111-112 4箇所 |![image](https://user-images.githubusercontent.com/8306554/34239967-5596461e-e64e-11e7-8837-76114c80ff5b.png) |![image](https://user-images.githubusercontent.com/8306554/34240021-aa090614-e64e-11e7-886c-6bb713de5e0b.png) |
+|4章 P.111        |![image](https://user-images.githubusercontent.com/8306554/34239967-5596461e-e64e-11e7-8837-76114c80ff5b.png) |![image](https://user-images.githubusercontent.com/8306554/34240021-aa090614-e64e-11e7-886c-6bb713de5e0b.png) |
 |5章 P.149 式5.14 |![image](https://user-images.githubusercontent.com/8306554/34240069-f282fbd4-e64e-11e7-9367-d02ede15be6e.png) |![image](https://user-images.githubusercontent.com/8306554/34240101-184fca4a-e64f-11e7-96d6-464e595dcfc1.png) |
 |5章 P.156 l.15   |この実装では、「3.5.2 ソフトマックス関数の実装上の注意」と「4.2.2 交差エントロピー誤差」で実装した関数 |この実装では、「3.5.2 ソフトマックス関数の実装上の注意」と「4.2.4 ［バッチ対応版］交差エントロピー誤差の実装」で実装した関数 |
 
