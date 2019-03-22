@@ -8,6 +8,7 @@
 
 |頁             |誤  |正  |
 |:--            |:-- |:-- |
+|1章 P.4 L.1    |https://www.continuum.io/downloads |https://www.anaconda.com/distribution |
 |5章 P.150 L.21 |次ように |次のように |
 
 ### 第10刷まで
