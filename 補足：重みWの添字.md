@@ -18,7 +18,7 @@ p.60とは独立して、新たに添字の付け方を導入したと理解し�
 
 
 ## 詳細
-第10版では、p.110とp.149で、重みWの添字を次のように修正しました。
+本件の経緯を話します。第10版で、p.110とp.149で、重みWの添字を次のように修正しました。
 
 ![行列の添字](https://raw.githubusercontent.com/oreilly-japan/deep-learning-from-scratch/images/matrix_index.png)
 
