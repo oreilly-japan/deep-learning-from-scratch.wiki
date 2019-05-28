@@ -26,7 +26,7 @@ p.60とは独立して、新たに添字の付け方を導入したと理解し�
 
 抜本的な修正は、p.60における添字の規則性を次のように変えることで行えます。
 
-![新しい行列の添字](https://raw.githubusercontent.com/oreilly-japan/deep-learning-from-scratch/images/matrix_index.png)
+![新しい行列の添字](https://raw.githubusercontent.com/oreilly-japan/deep-learning-from-scratch/images/matrix_index2.png)
 
 上の添字の規則性に帰ることで、p.60周辺部分のWの添字とそれ以降のWの添字の整合性が一致します。
 ただし、上の修正を行うと、本書の多くの箇所に影響があるため、現在その修正は保留しています。
