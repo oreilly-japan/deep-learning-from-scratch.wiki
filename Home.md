@@ -1,4 +1,4 @@
-# 「ゼロから作るDL」のwiki
+# 「ゼロから作るDeep Learning」のwiki
 
 このwikiページは、主に正誤表や補足のために使用します。
 
