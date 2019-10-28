@@ -4,6 +4,17 @@
 
 本ページに掲載されていない誤植など間違いを見つけた方は、[japan＠oreilly.co.jp](<mailto:japan＠oreilly.co.jp>)までお知らせください。
 
+### 第14刷まで
+
+|頁            |誤  |正  |
+|:--           |:-- |:-- |
+|4章 P.88 L.13 |2乗和誤差（mean squared error）でしょう。          |2乗和誤差（sum of squared error）でしょう。 |
+|4章 P.89 L.5  |`def mean_squared_error(y, t):`                    |`def sum_squared_error(y, t):` |
+|4章 P.89 L.15 |`>>> mean_squared_error(np.array(y), np.array(t))` |`>>> sum_squared_error(np.array(y), np.array(t))` |
+|4章 P.89 L.20 |`>>> mean_squared_error(np.array(y), np.array(t))` |`>>> sum_squared_error(np.array(y), np.array(t))` |
+|索引 P.294    |mean squared error ……… 88                       |sum of squared error ……… 88 |
+|索引 P.294    |`mean_squared_error()` ……… 89                   |`sum_squared_error()` ……… 89 |
+
 ### 第13刷まで
 
 |頁             |誤  |正  |
