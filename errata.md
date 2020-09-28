@@ -12,6 +12,7 @@
 |4章 P.89 L.5   |`def mean_squared_error(y, t):`                        |`def sum_squared_error(y, t):` |
 |4章 P.89 L.15  |`>>> mean_squared_error(np.array(y), np.array(t))`     |`>>> sum_squared_error(np.array(y), np.array(t))` |
 |4章 P.89 L.20  |`>>> mean_squared_error(np.array(y), np.array(t))`     |`>>> sum_squared_error(np.array(y), np.array(t))` |
+|4章 P.98 L.11,L18  |`10e-50`     |`1e-50` |
 |6章 P.176 L.4  |4つの手法を説明してきましが、                          |4つの手法を説明してきましたが、 |
 |7章 P.227 L.16 |`def __init__(self, pool_h, pool_w, stride=1, pad=0):` |`def __init__(self, pool_h, pool_w, stride=2, pad=0):` |
 |8章 P.243 L.6  |`deep_conv_net_params.pkl`                             |`deep_convnet_params.pkl` |
