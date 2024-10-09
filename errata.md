@@ -4,6 +4,12 @@
 
 本ページに掲載されていない誤植など間違いを見つけた方は、[japan＠oreilly.co.jp](<mailto:japan＠oreilly.co.jp>)までお知らせください。
 
+### 第15刷まで
+
+|頁               |誤  |正  |
+|:--              |:-- |:-- |
+|6章 P.202 L.14   |ハイパラメータ |ハイパーパラメータ |
+
 ### 第14刷まで
 
 |頁               |誤  |正  |
@@ -18,7 +24,6 @@
 |7章 P.232 L.9    |`lastLayer`  |`last_layer` |
 |7章 P.232 L.20   |`lastLayer`  |`last_layer` |
 |7章 P.232 L.32   |`lastLayer`  |`last_layer` |
-
 
 ### 第13刷まで
 
